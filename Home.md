@@ -10,7 +10,7 @@ The purpose of the example Jquery package is to share information with other dev
 
 ![image](https://user-images.githubusercontent.com/101743897/166659500-98651634-22a5-4876-9b77-6f1211c4b146.png)
 
-1. 3. ExampleToggleInJquery_1.11.2
+**3. ExampleToggleInJquery_1.11.2**
 
 ![image](https://user-images.githubusercontent.com/101743897/166659734-eda93623-d223-4a41-af16-78f11c88b302.png)
 
